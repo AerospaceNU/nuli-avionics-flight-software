@@ -61,7 +61,7 @@ ArduinoVoltageSensor batteryVoltageSensor(VOLTAGE_SENSE_PIN, VOLTAGE_SENSE_SCALE
 ArduinoFram fram(FRAM_CS_PIN);
 IndicatorLED led(LIGHT_PIN);
 IndicatorBuzzer buzzer(BUZZER_PIN, 4000, 1000);
-ArduinoServo airbrakeServo(AUX_2_PIN, 1000, 2050);
+ArduinoServo airbrakeServo(AUX_2_PIN, 900, 2050);
 constexpr uint32_t AIRBRAKE_STEP_MS = 2000;
 enum AirbrakeStep_e {
     AIRBRAKE_STOWED,
